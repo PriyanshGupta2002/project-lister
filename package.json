@@ -16,7 +16,7 @@
     "bcryptjs": "^2.4.3",
     "debug": "^4.3.4",
     "encoding": "^0.1.13",
-    "langchain": "^0.0.170",
+    "langchain": "^1.4.0",
     "moment": "^2.29.4",
     "next": "13.5.5",
     "next-auth": "^4.24.4",
